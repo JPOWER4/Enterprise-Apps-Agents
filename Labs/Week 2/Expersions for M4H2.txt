@@ -1,0 +1,10 @@
+if(equals(body('Parse_JSON')?['category'],'Hardware'),100000000,
+if(equals(body('Parse_JSON')?['category'],'Software'),100000001,
+if(equals(body('Parse_JSON')?['category'],'Travel'),100000002,
+if(equals(body('Parse_JSON')?['category'],'Facilities'),100000003,
+if(equals(body('Parse_JSON')?['category'],'HR'),100000004,100000005)))))
+
+
+if(equals(body('Parse_JSON')?['category'],'High'),126550002,
+if(equals(body('Parse_JSON')?['category'],'Medium'),126550001,126550000))
+
